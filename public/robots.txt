@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /llms.txt
+Allow: /api/v2/reels
+Disallow: /api/v2/admin
+Disallow: /api/v2/private

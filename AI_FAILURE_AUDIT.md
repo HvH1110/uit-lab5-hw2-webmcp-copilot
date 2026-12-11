@@ -20,4 +20,6 @@
 - **Verified Fix:** Implemented strictly typed W3C `NavigatorModelContext` & `WebMcpClient` interfaces with a browser-safe fallback adapter so both real WebMCP browsers and standard Chrome/Vitest run cleanly.
 
 ## Part B — Implementation & Verification Failures
-*(Populated during P2–P5)*
+
+### HW2-B1 — Clean-run audit summary
+- All 5 quality gates (`tsc --noEmit`, `eslint .`, `vitest run` 8/8, `audit:deprecations`, `vite build`) passed on the first run after applying prior Lab 5/6 lessons (`@types/node`, `vite/client`, inline favicon, strict ESLint without `!` non-null assertions).
